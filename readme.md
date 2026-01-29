@@ -4,8 +4,8 @@
 
 A curated list of fantastically awesome software for Apple's macOS operating system. This list was inspired by
 [Awesome Sysadmin](https://github.com/kahun/awesome-sysadmin). Legend: Open Source apps = ![Open Source][oss]. Paid
-apps = ![Dollar][mon]. Free apps have a ![Free][free] icon. Any app with a yellow star (![Star][fav]) is one of my 
-favorites and something that I recommend you check out. Note: I wanted to have a little fun with the version numbers, 
+apps = ![Dollar][mon]. Free apps have a ![Free][free] icon. Any app with a yellow star (![Star][fav]) is one of my
+favorites and something that I recommend you check out. Note: I wanted to have a little fun with the version numbers,
 so starting with v1.9.4, all versions will be named after sci-fi robots, androids, cyborgs, supercomputers, etc.
 
 - [Academics](#academics)
@@ -143,7 +143,7 @@ Audio and Music players, Trackers, Digital Audio Workstation software.
 
 - [AirFoil](https://rogueamoeba.com/airfoil/) - Hear Your Audio Everywhere. ![Dollar][mon]
 - [Audio Hijack](https://rogueamoeba.com/audiohijack/) - Record any audio. ![Dollar][mon]
-- [Background Music](https://github.com/kyleneideck/BackgroundMusic) - macOS Audio Utility. ![Open Source][oss] 
+- [Background Music](https://github.com/kyleneideck/BackgroundMusic) - macOS Audio Utility. ![Open Source][oss]
 - [Balance Lock](https://www.tunabellysoftware.com/balance_lock/) - Prevents audio balance from drifting left or right. ![Free][free]
 - [BlackHole](https://existential.audio/blackhole/) - Route Audio Between Apps. ![Open Source][oss]
 - [Boom3D](https://www.globaldelight.com/boom/) - Volume Booster & Equalizer. ![Dollar][mon]
@@ -183,7 +183,7 @@ Audio and Music players, Trackers, Digital Audio Workstation software.
 - [BlueHarvest](https://zeroonetwenty.com/blueharvest/) - Keep your disks clean of macOS metadata. ![Dollar][mon]
 - [Clean-Me](https://github.com/Kevin-De-Koninck/Clean-Me) - A macOS system analyser and cleaner. ![Free][free]
 - [CleanMyMac X](https://macpaw.com/cleanmymac) - Your Mac. As good as new. ![Dollar][mon] ![Star][fav]
-- [Daisy Disk](https://daisydiskapp.com/) - What’s taking up your disk space? ![Dollar][mon] ![Star][fav]
+- [Daisy Disk](https://daisydiskapp.com/) - What's taking up your disk space? ![Dollar][mon] ![Star][fav]
 - [Disk Doctor](https://fiplab.com/apps/disk-doctor-for-mac) - Removes tons of unneeded files. ![Dollar][mon]
 - [Duplicate Detective](https://fiplab.com/apps/duplicate-detective-for-mac) - Remove duplicate files from your Mac. ![Dollar][mon]
 - [Monolingual](http://ingmarstein.github.io/Monolingual/) - Frees up disk space by removing unused languages files. ![Open Source][oss]
@@ -249,7 +249,7 @@ Audio and Music players, Trackers, Digital Audio Workstation software.
 - [Feishu](https://www.feishu.cn/en/) - The Only All-in-One Platform You Will Ever Need. ![Free][free]
 - [Loom](https://www.loom.com/) - Take back your time. ![Free][free]
 - [Teams](https://www.microsoft.com/en-us/microsoft-teams/download-app?SilentAuth=1) - Connect and collaborate with anyone from anywhere. ![Dollar][mon]
-- [Screen](https://screen.so/#/home) - Work together like you’re in the same room. ![Free][free]
+- [Screen](https://screen.so/#/home) - Work together like you're in the same room. ![Free][free]
 - [Skype](https://www.skype.com/en/) - Your chats are about to get much better. ![Free][free]
 - [Slack](https://slack.com/) - Team-based collaboration tool. ![Free][free]
 - [Workplace by Facebook](https://www.facebook.com/workplace) - Change the way you work. ![Free][free]
@@ -267,7 +267,7 @@ Audio and Music players, Trackers, Digital Audio Workstation software.
 ### Calendar
 
 - [BusyCal](https://www.busymac.com/busycal/) - Powerful, Elegant, Customizable Calendar for macOS. ![Dollar][mon]
-- [Calendars](https://readdle.com/calendars) - Own your time. ![Dollar][mon] 
+- [Calendars](https://readdle.com/calendars) - Own your time. ![Dollar][mon]
 - [Fantastical](https://flexibits.com/fantastical) - The calendar app you won't be able to live without. ![Dollar][mon]
 - [Informant](https://www.pocketinformant.com/products/mac-organizer-app/) - The best calendar app for macOS. ![Dollar][mon]
 - [Itsycal](http://www.mowglii.com/itsycal/) - Itsycal is a tiny calendar for your Mac's menu bar. ![Open Source][oss]
@@ -305,7 +305,7 @@ Audio and Music players, Trackers, Digital Audio Workstation software.
 
 ### Design
 
-- [Figma](https://figma.com) — Create, test, and ship better designs from start to finish. ![Free][free]
+- [Figma](https://figma.com) - Create, test, and ship better designs from start to finish. ![Free][free]
 - [LibrePCB](https://librepcb.org/) - A new, powerful and intuitive EDA tool for everyone. ![Open Source][oss]
 - [Framer](https://www.framer.com/) - App prototyping tool. ![Dollar][mon] & s![Free][free]
 - [Mockplus](https://www.mockplus.com/download/mockplus-classic) - Prototype faster. smarter. easier. ![Free][free]
@@ -318,7 +318,7 @@ Audio and Music players, Trackers, Digital Audio Workstation software.
 
 - [Captain](https://getcaptain.co) - Manage Docker containers. Free. ![Free][free]
 - [Container PS](https://github.com/Toinane/container-ps) - Menu Bar app for Docker. ![Open Source][oss]
-- [Docker Desktop](https://www.docker.com/products/docker-desktop) - The world’s leading software containerization platform. ![Free][free]
+- [Docker Desktop](https://www.docker.com/products/docker-desktop) - The world's leading software containerization platform. ![Free][free]
 - [Kitematic](https://kitematic.com/) - Run containers through a GUI. ![Open Source][oss]
 - [Kubernetic](https://www.kubernetic.com/) - The Kubernetes Desktop Client. ![Dollar][mon]
 - [Kui](https://github.com/kubernetes-sigs/kui) - Hybrid command-line/UI development experience for cloud. ![Open Source][oss]
@@ -346,7 +346,7 @@ Audio and Music players, Trackers, Digital Audio Workstation software.
 - [Canary](https://canarymail.io/) - Secure Email App for Mac and iPhone. ![Dollar][mon]
 - [eM Client](https://www.emclient.com) - Boost your email. Skyrocket your productivity. Free & ![Dollar][mon] ![Star][fav]
 - [FMail](https://fmail-app.fr/index.html?22050731) - The free native Mac application for Fastmail users. ![Free][free]
-- [imap-backup](https://github.com/joeyates/imap-backup) - Backup IMAP accounts to disk. ![Open Source][oss] 
+- [imap-backup](https://github.com/joeyates/imap-backup) - Backup IMAP accounts to disk. ![Open Source][oss]
 - [MailMate](https://freron.com/) - IMAP email client for macOS. ![Dollar][mon]
 - [Mailspring](https://getmailspring.com/) - Boost your productivity and send better emails. ![Free][free]
 - [Mimestream](https://mimestream.com/) - A native macOS email client for Gmail. ![Dollar][mon]
@@ -365,7 +365,7 @@ Audio and Music players, Trackers, Digital Audio Workstation software.
 - [Kavita](https://www.kavitareader.com/) - Self-hosted digital library. ![Open Source][oss]
 - [Kindle](https://www.amazon.com/kindle-dbs/fd/kcp) - Read Kindle books on your Mac. ![Free][free]
 - [Kitabu](https://www.kitabu.me/) - Kitabu is your EPUB reading application and cloud library. ![Free][free]
-- [Sigil](https://sigil-ebook.com/) — Sigil is a multi-platform EPUB ebook Editor ![Free][free]
+- [Sigil](https://sigil-ebook.com/) - Sigil is a multi-platform EPUB ebook Editor ![Free][free]
 
 ### File Synchronization
 
@@ -425,27 +425,28 @@ Audio and Music players, Trackers, Digital Audio Workstation software.
 - [HStracker](https://hsreplay.net) - Find the best deck for your rank and region. ![Free][free]
 - [MetalNES](https://github.com/iaddis/metalnes) - Transistor level NES simulation. ![Open Source][oss]
 - [OpenEmu](https://openemu.org/) - Video game emulation. ![Open Source][oss] ![Star][fav]
-- [ReDoomEd](http://twilightedge.com/mac/redoomed/) - Port of “DoomEd”, id Software’s Doom map editor for NeXTSTEP (1993).
+- [ReDoomEd](http://twilightedge.com/mac/redoomed/) - Port of "DoomEd", id Software's Doom map editor for NeXTSTEP (1993).
 - [Rolisteam](https://rolisteam.org/) - Manage tabletop role playing games with remote friends/players. ![Open Source][oss]
 - [Slade](http://slade.mancubus.net) - A modern editor for Doom. ![Star][fav]
 - [Stockfish](https://stockfishchess.org/) - Strong open source chess engine. ![Open Source][oss]
 - [TIC-80](https://nesbox.itch.io/tic80) - A fantasy computer for making, playing and sharing tiny games. ![Dollar][mon]
 - [xemu](https://xemu.app/) - Original Xbox Emulator. ![Open Source][oss]
 - [Zandronum](https://zandronum.com/) - Leading the way in newschool multiplayer Doom online. ![Free][free]
-- [ZDL](https://zdl.vectec.net/wiki/Main_Page) - A cross-platform launcher. ![Free][free] 
+- [ZDL](https://zdl.vectec.net/wiki/Main_Page) - A cross-platform launcher. ![Free][free]
 
 ### Game Development
 
 - [Blender](https://www.blender.org/) - A new era for content creation. ![Open Source][oss]
 - [Godot](https://godotengine.org/) - Free and open source game engine. Loved by indie devs. ![Open Source][oss]
 - [Unity](https://unity.com/) - The platform of choice for multiplayer hits. ![Free][free]
-- [Unreal Engine](https://www.unrealengine.com/en-US/) - The world’s most open and advanced real-time 3D creation tool. ![Free][free]
+- [Unreal Engine](https://www.unrealengine.com/en-US/) - The world's most open and advanced real-time 3D creation tool. ![Free][free]
 
 ### Graphics
 
 - [Adapter](https://macroplant.com/adapter) - Adapter Converts Video, Audio and Images. ![Free][free]
 - [Amadine](https://amadine.com/) - The ultimate vector graphics software for macOS. ![Dollar][mon]
-- [CleanShot](https://cleanshot.com/) - Capture your Mac’s screen like a pro. ![Dollar][mon]
+- [Capty](https://capty.app/) - Lightning-fast screen recordings with a native macOS experience. ![Dollar][mon]
+- [CleanShot](https://cleanshot.com/) - Capture your Mac's screen like a pro. ![Dollar][mon]
 - [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/) - Professional Editing, Color, Effects and Audio Post! ![Dollar][mon]
 - [Gifox](https://gifox.io/) - Delightful GIF Recording and Sharing App. ![Free][free]
 - [Hologram](https://gethologram.com/) - The Best Wallpaper App for macOS. ![Dollar][mon]
@@ -709,7 +710,7 @@ Audio and Music players, Trackers, Digital Audio Workstation software.
 - [Notion](https://www.notion.so) - Write, plan, collaborate, and get organized. ![Open Source][oss]
 - [Obsidian](https://obsidian.md/) - Note-taking & Knowledge Management with Markdown. ![Free][free]
 - [OneNote](http://www.onenote.com/) - Note manager from Microsoft. ![Free][free] & ![Dollar][mon]
-- [Outline](https://www.getoutline.com/) - Your team’s knowledge base. ![Free][free] 
+- [Outline](https://www.getoutline.com/) - Your team's knowledge base. ![Free][free]
 - [QOwnNotes](https://www.qownnotes.org/) - Plain-text file markdown note taking with Nextcloud integration. ![Open Source][oss]
 - [Standard Notes](https://standardnotes.org/) - Free to use, cross-platform sync, and end-to-end privacy. ![Open Source][oss]
 - [Tot](https://tot.rocks/) - Collect & edit text on macOS, iOS, and iPadOS. ![Dollar][mon]
@@ -794,7 +795,7 @@ Audio and Music players, Trackers, Digital Audio Workstation software.
 ### Programming Utilities
 
 - [Anvil](https://anvilformac.com/) - Menubar app for managing local websites. ![Free][free]
-- [BBC Basic Editor](https://bbcmic.ro/) - BBC Micro Model B Basic Editor. ![Free][free] 
+- [BBC Basic Editor](https://bbcmic.ro/) - BBC Micro Model B Basic Editor. ![Free][free]
 - [Boop](https://apps.apple.com/us/app/boop/id1518425043) - A more powerful alternative to DevToys ![Free][free]
 - [Codespace](https://codespace.app/) - The code snippet manager you've been waiting for. ![Dollar][mon]
 - [Codye](https://darioroa.com/codye/) - Present code in more than 180 languages and 80 themes. ![Dollar][mon]
@@ -855,7 +856,7 @@ Audio and Music players, Trackers, Digital Audio Workstation software.
 ### Screen Savers
 
 - [Ariel](https://github.com/JohnCoates/Aerial) - Apple TV Aerial Screensaver for macOS. ![Open Source][oss]
-- [MusaicFM](https://github.com/obrhoff/MusaicFM) - Screensaver inspired by Apple’s inbuilt iTunes Screensaver. ![Open Source][oss]
+- [MusaicFM](https://github.com/obrhoff/MusaicFM) - Screensaver inspired by Apple's inbuilt iTunes Screensaver. ![Open Source][oss]
 - [Wonderful-Tools-Screensaver](https://github.com/aidev1065/Wonderful-Tools-Screensaver/) - Screensaver based on Apple's September Event 2019. ![Open Source][oss]
 - [XScreenSaver](https://www.jwz.org/xscreensaver/) - Collection of free screen savers for macOS. ![Free][free]
 
@@ -1071,7 +1072,7 @@ Audio and Music players, Trackers, Digital Audio Workstation software.
 ### Web Browsers
 
 - [Arc](https://arc.net/) - New browser from [The Browser Company](https://thebrowser.company/). ![Free][free]
-- [Avast Secure Browser](https://www.avast.com/secure-browser#mac) - The private browser that’s up to 4x faster. ![Free][free]
+- [Avast Secure Browser](https://www.avast.com/secure-browser#mac) - The private browser that's up to 4x faster. ![Free][free]
 - [Basilisk](https://www.basilisk-browser.org/) - A XUL-based web-browser. ![Free][free]
 - [Brave](https://brave.com/) - On a mission to fix the web. ![Free][free]
 - [Browserosaurus](https://browserosaurus.com/) - The browser prompter for macOS. ![Free][free]
@@ -1106,7 +1107,7 @@ Audio and Music players, Trackers, Digital Audio Workstation software.
 - [LayAuto 3](https://layautoapp.com/) - Your next favorite window manager. ![Dollar][mon]
 - [Magnet](http://magnet.crowdcafe.com) - Window manager for MacOS. ![Dollar][mon]
 - [Moom](https://manytricks.com/moom/) - Move and zoom windows. ![Dollar][mon]
-- [Mosaic](https://mosaic.rcopstein.com/) - 
+- [Mosaic](https://mosaic.rcopstein.com/) -
 - [Penc](https://deniz.co/penc/) - Trackpad-oriented window manager for macOS. ![Open Source][oss]
 - [Phoenix](https://github.com/kasper/phoenix/) - A lightweight window and app manager scriptable with JavaScript. ![Open Source][oss]
 - [Rectangle](https://rectangleapp.com/) - Move and resize windows in macOS. ![Open Source][oss] ![Star][fav]
@@ -1125,12 +1126,12 @@ Audio and Music players, Trackers, Digital Audio Workstation software.
 - [BookletCreator](https://www.bookletcreator.com/) - Create a booklet from a PDF document. ![Dollar][mon]
 - [Calmly Writer](https://calmlywriter.com/) - Distraction-Free Writing. ![Dollar][mon]
 - [Dictionaries](https://dictionaries.io/) - Bidirectional translation, spellchecking and pronunciation. ![Dollar][mon]
-- [Fountain](https://fountain.io/) - Fountain is a plain text markup language for screenwriting. ![Free][free] 
+- [Fountain](https://fountain.io/) - Fountain is a plain text markup language for screenwriting. ![Free][free]
 - [Grammarly](https://www.grammarly.com/) - Great Writing, Simplified. ![Dollar][mon]
 - [IA Writer](https://ia.net/writer/) - Designed to provide the best digital writing experience. ![Dollar][mon] ![Star][fav]
 - [Ludwig](https://ludwig.guru/) - Sentence search engine that helps you write better English. ![Dollar][mon] & Free
 - [Mellel](https://www.mellel.com/mellel/) - The word processor of choice for any serious writer. ![Dollar][mon]
-- [Nisus InfoClick](https://nisus.com/InfoClick/) - Stop Searching For Emails– Start Finding. ![Dollar][mon]
+- [Nisus InfoClick](https://nisus.com/InfoClick/) - Stop Searching For Emails- Start Finding. ![Dollar][mon]
 - [Nisus Thesaurus](https://www.nisus.com/Thesaurus/) - Free Thesaurus for macOS. ![Free][free]
 - [Nisus Writer Express](https://nisus.com/Express/) - Flexible, Affordable Writing App for the Mac. ![Dollar][mon]
 - [Nisus Writer Pro](https://nisus.com/pro/) - The Amazing Word Processor for the Mac. ![Dollar][mon]
